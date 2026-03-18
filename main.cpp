@@ -37,7 +37,7 @@ int detect_codes(zbar::ImageScanner &scanner, cv::Mat &frame, unordered_set <str
 int main() {
   // How often the video should be sampled for a QR code, in seconds, increase
   // this number for higher performance, but lower accuracy
-  int sample_period = 0.5;
+  double sample_period = 0.5;
 
   cout << "Starting capture" << endl;
 
